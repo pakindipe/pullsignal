@@ -1,0 +1,15 @@
+{
+  "name": "pullsignal",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "npm run dev --workspace @pullsignal/web",
+    "build": "npm run build --workspace @pullsignal/web",
+    "lint": "npm run lint --workspace @pullsignal/web",
+    "typecheck": "npm run typecheck --workspace @pullsignal/web"
+  }
+}
+
